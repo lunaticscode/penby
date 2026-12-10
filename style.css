@@ -1,0 +1,62 @@
+/* 앱과 같은 색(client/src/index.css). 글꼴은 운영체제 것만 써서 외부 요청이 없다 */
+:root {
+  color-scheme: light dark;
+  --bg: oklch(0.975 0.006 245);
+  --text: oklch(0.23 0.03 265);
+  --soft: oklch(0.44 0.03 262);
+  --line: oklch(0.3 0.04 265 / 15%);
+  --pen: oklch(0.5 0.085 190);
+  --by: oklch(0.52 0.14 45);
+  --mark: oklch(0.9 0.14 95);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: oklch(0.17 0.025 268);
+    --text: oklch(0.94 0.008 265);
+    --soft: oklch(0.78 0.025 265);
+    --line: oklch(1 0 0 / 14%);
+    --pen: oklch(0.83 0.1 190);
+    --by: oklch(0.84 0.1 50);
+    --mark: oklch(0.45 0.1 95);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.75 system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+header, main { max-width: 46rem; margin-inline: auto; padding-inline: 1.25rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1.5rem; }
+.brand { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--text); font-size: 1.25rem; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; }
+.brand b { color: var(--by); }
+.brand svg { width: 1.9rem; fill: none; stroke-linecap: round; stroke-width: 10; }
+.brand .pen { stroke: var(--pen); }
+.brand .by { stroke: var(--by); }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.925rem; }
+nav a { padding-block: 0.4rem; color: var(--soft); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
+nav a[aria-current] { font-weight: 600; }
+main { padding-block: 1.5rem 6rem; }
+h1 { margin: 0 0 1.25rem; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.25; letter-spacing: -0.025em; text-wrap: balance; }
+h2 { margin: 3rem 0 0.75rem; font-size: 1.3rem; line-height: 1.4; letter-spacing: -0.015em; }
+h3 { margin: 2rem 0 0.5rem; font-size: 1.05rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.35rem; }
+main a { color: var(--pen); text-underline-offset: 0.2em; }
+a:focus-visible, .table:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; border-radius: 3px; }
+code { font-size: 0.875em; font-family: ui-monospace, Menlo, monospace; }
+.table { margin: 0 0 1.25rem; overflow-x: auto; }
+table { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: 0.9rem; line-height: 1.6; }
+th, td { padding: 0.65rem 1rem 0.65rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+td:first-child { min-width: 7rem; font-weight: 500; }
+mark { padding-inline: 0.25em; border-radius: 3px; background: var(--mark); color: inherit; }
+.draft { margin: 0; padding: 0.6rem 1.25rem; background: var(--mark); font-size: 0.9rem; text-align: center; }
+.home { padding-top: 4rem; }
+.home h1 { font-size: clamp(2.1rem, 7vw, 3.25rem); line-height: 1.15; }
+.home h1 + p { max-width: 36rem; color: var(--soft); font-size: 1.125rem; }
