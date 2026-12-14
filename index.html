@@ -6,25 +6,182 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Penby | 대화에만 집중하세요. 기록은 Penby가 맡습니다.</title>
-<meta name="description" content="Penby는 대화를 녹음해 텍스트와 요약 초안으로 정리하는 Mac 앱입니다. 회의, 세미나, 상담, 멘토링처럼 기록이 필요한 대화에 쓸 수 있습니다.">
+<meta name="description" content="녹음하면 누가 무슨 말을 했는지 텍스트로 정리하고, 결정 사항과 할 일까지 요약 초안으로 만들어 주는 Mac 앱입니다. 회의, 세미나, 상담, 멘토링처럼 기록이 필요한 모든 대화에 쓸 수 있습니다.">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<input class="theme-input" type="radio" name="theme" id="theme-auto" checked aria-label="시스템 설정"><input class="theme-input" type="radio" name="theme" id="theme-light" aria-label="라이트"><input class="theme-input" type="radio" name="theme" id="theme-dark" aria-label="다크">
 <header>
 <a class="brand" href="./" aria-label="Penby 홈"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="by" d="M31 31L50 56"/><path class="pen" d="M38 8L14 56"/></svg><span>Pen<b>by</b></span></a>
 <nav><a href="./support/">지원</a><a href="./privacy/">개인정보 처리방침</a><a href="./en/" lang="en" hreflang="en">English</a></nav>
+<div class="theme" title="화면 테마"><label for="theme-auto" title="시스템 설정"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" class="fill"/></svg><span class="sr">시스템 설정</span></label><label for="theme-light" title="라이트"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><span class="sr">라이트</span></label><label for="theme-dark" title="다크"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="sr">다크</span></label></div>
 </header>
 <main class="home">
-<h1>대화에만 집중하세요. 기록은 Penby가 맡습니다.</h1>
-<p>Penby는 대화를 녹음해 텍스트와 요약 초안으로 정리하는 Mac 앱입니다. 회의, 세미나, 상담, 멘토링처럼 기록이 필요한 대화에 쓸 수 있습니다.</p>
-<p>App Store 출시를 준비하고 있습니다.</p>
-<h2>누가 무슨 말을 했는지</h2>
-<p>한국어와 영어 대화를 텍스트로 바꾸고 말한 사람을 구분합니다. 요약의 근거 시각을 누르면 그 부분을 다시 들을 수 있습니다.</p>
-<h2>필요한 형식으로</h2>
-<p>회의록, 세미나, 상담, 멘토링 등 상황에 맞는 형식으로 요약 초안을 만듭니다. 직접 고친 뒤 PDF나 텍스트로 저장합니다. AI가 만든 초안은 틀릴 수 있으니 원문과 함께 확인해 주세요.</p>
-<h2>처리는 Mac 안에서</h2>
-<p>녹음과 텍스트 변환, 요약은 기본적으로 사용자의 Mac에서 처리합니다. 외부 AI 요약은 직접 연결하고 고른 경우에만 대화 텍스트를 보냅니다. 자세한 내용은 <a href="./privacy/">개인정보 처리방침</a>에 있습니다.</p>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span>Mac App Store 출시 준비 중</p>
+    <h1>대화에만 집중하세요.<br><span class="grad">기록은 Penby가</span> 맡습니다.</h1>
+    <p class="lead">녹음하면 누가 무슨 말을 했는지 텍스트로 정리하고, 결정 사항과 할 일까지 요약 초안으로 만들어 주는 Mac 앱입니다. 회의, 세미나, 상담, 멘토링처럼 기록이 필요한 모든 대화에 쓸 수 있습니다.</p>
+    <ul class="chips" aria-label="특징">
+      <li>기본은 내 Mac 안에서 처리</li>
+      <li>한국어·영어</li>
+      <li>3시간 무료</li>
+    </ul>
+  </div>
+  <figure class="hero-shot">
+    <div class="window">
+      <img class="on-light" src="./shots/ko-light-1.webp" width="1600" height="1000" alt="요약 화면: 주요 결정 사항과 할 일 표, 오른쪽에 화자별 대화 내용" fetchpriority="high">
+      <img class="on-dark" src="./shots/ko-dark-1.webp" width="1600" height="1000" alt="요약 화면: 주요 결정 사항과 할 일 표, 오른쪽에 화자별 대화 내용" loading="lazy">
+    </div>
+    <p class="float float-a" aria-hidden="true"><span class="play">▷ 00:14</span> 근거 시각을 누르면 그 부분을 다시 들어요</p>
+    <p class="float float-b" aria-hidden="true"><span class="who me">나</span><span class="who other">상대방</span> 말한 사람을 구분해요</p>
+  </figure>
+</section>
+
+<section class="steps" aria-labelledby="steps-title">
+  <h2 id="steps-title" class="center">녹음 버튼 하나로, 요약 초안까지</h2>
+  <ol>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+      <h3>녹음</h3>
+      <p>상대방의 동의를 확인하고 녹음합니다. 일시정지도 할 수 있어요.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 10h10M4 14h16M4 18h8"/></svg>
+      <h3>텍스트 변환</h3>
+      <p>말을 글로 옮기고 말한 사람을 나눠 적습니다.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg>
+      <h3>요약 초안</h3>
+      <p>고른 형식에 맞춰 결정 사항, 할 일, 논의 내용을 정리합니다.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/></svg>
+      <h3>고치고 저장</h3>
+      <p>문서처럼 고친 뒤 PDF나 텍스트로 내보냅니다.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="feature" aria-labelledby="f-transcript">
+  <div class="feature-copy">
+    <p class="kicker">대화 내용</p>
+    <h2 id="f-transcript">누가 무슨 말을 했는지 한눈에</h2>
+    <p>말한 사람마다 색을 나눠 대화를 보여 줍니다. 시각을 누르면 그 순간부터 다시 들을 수 있고, 찾기와 화자별 보기로 필요한 말을 빠르게 찾습니다.</p>
+    <ul class="ticks">
+      <li>한국어와 영어 대화</li>
+      <li>내 목소리를 등록하면 "나"를 알아서 찾아요</li>
+      <li>잘못 나뉘었으면 직접 고를 수 있어요</li>
+    </ul>
+  </div>
+  <figure class="shot">
+    <img class="on-light" src="./shots/ko-light-3.webp" width="1600" height="1000" alt="대화 내용 화면: 나와 상대방의 발화가 시각과 함께 나열됨" loading="lazy">
+    <img class="on-dark" src="./shots/ko-dark-3.webp" width="1600" height="1000" alt="대화 내용 화면: 나와 상대방의 발화가 시각과 함께 나열됨" loading="lazy">
+  </figure>
+</section>
+
+<section class="feature flip" aria-labelledby="f-formats">
+  <div class="feature-copy">
+    <p class="kicker">형식별 요약</p>
+    <h2 id="f-formats">상황에 맞는 형식을 고르세요</h2>
+    <p>회의록, 세미나, 발표, 법률 상담, 멘토링, 코칭처럼 대화마다 필요한 칸이 다릅니다. 형식을 고르면 그 칸에 맞춰 정리하고, 빠진 내용은 추가 항목으로 덧붙입니다.</p>
+    <ul class="ticks">
+      <li>요약마다 근거가 된 대화 시각을 함께 표시</li>
+      <li>원하면 Claude, ChatGPT, Cursor로도 요약</li>
+    </ul>
+  </div>
+  <figure class="shot">
+    <img class="on-light" src="./shots/ko-light-4.webp" width="1600" height="1000" alt="요약 만들기 창: 요약할 곳과 회의록 등 형식 카드" loading="lazy">
+    <img class="on-dark" src="./shots/ko-dark-4.webp" width="1600" height="1000" alt="요약 만들기 창: 요약할 곳과 회의록 등 형식 카드" loading="lazy">
+  </figure>
+</section>
+
+<section class="feature" aria-labelledby="f-ask">
+  <div class="feature-copy">
+    <p class="kicker">질문하기</p>
+    <h2 id="f-ask">녹음에 바로 물어보세요</h2>
+    <p>"비가 오면 어떻게 하기로 했죠?"처럼 물으면 대화에서 근거를 찾아 답합니다. 답 옆의 시각을 누르면 실제로 그 말이 나온 부분을 들을 수 있습니다.</p>
+    <ul class="ticks">
+      <li>질문과 답은 저장하지 않아요</li>
+    </ul>
+  </div>
+  <figure class="shot">
+    <img class="on-light" src="./shots/ko-light-5.webp" width="1600" height="1000" alt="질문하기 화면: 질문에 대한 답과 근거 발화" loading="lazy">
+    <img class="on-dark" src="./shots/ko-dark-5.webp" width="1600" height="1000" alt="질문하기 화면: 질문에 대한 답과 근거 발화" loading="lazy">
+  </figure>
+</section>
+
+<section class="feature flip" aria-labelledby="f-edit">
+  <div class="feature-copy">
+    <p class="kicker">편집과 내보내기</p>
+    <h2 id="f-edit">고쳐서 PDF로 저장하세요</h2>
+    <p>요약 초안을 A4 문서처럼 열어 워드처럼 고칩니다. 표와 목록은 그대로 두고, 다 고치면 PDF나 텍스트로 저장합니다. AI가 만든 초안은 틀릴 수 있으니 근거 시각으로 원래 대화를 확인해 주세요.</p>
+  </div>
+  <figure class="shot">
+    <img class="on-light" src="./shots/ko-light-6.webp" width="1600" height="1000" alt="요약 편집 창: A4 문서 모양의 요약 초안" loading="lazy">
+    <img class="on-dark" src="./shots/ko-dark-6.webp" width="1600" height="1000" alt="요약 편집 창: A4 문서 모양의 요약 초안" loading="lazy">
+  </figure>
+</section>
+
+<section class="themes" aria-labelledby="themes-title">
+  <div class="center">
+    <p class="kicker">라이트 · 다크</p>
+    <h2 id="themes-title">낮에도 밤에도 편안하게</h2>
+    <p class="sub">Mac 설정을 따라가고, 화면 위 버튼으로 언제든 바꿀 수 있습니다.</p>
+  </div>
+  <figure class="split">
+    <img src="./shots/ko-light-2.webp" width="1600" height="1000" alt="라이트 테마의 녹음 화면" loading="lazy">
+    <img class="split-dark" src="./shots/ko-dark-2.webp" width="1600" height="1000" alt="다크 테마의 녹음 화면" loading="lazy">
+    <span class="tag tag-light" aria-hidden="true">라이트</span>
+    <span class="tag tag-dark" aria-hidden="true">다크</span>
+  </figure>
+</section>
+
+<section class="privacy" aria-labelledby="privacy-title">
+  <div class="center">
+    <p class="kicker">개인정보</p>
+    <h2 id="privacy-title">대화는 내 Mac에 머뭅니다</h2>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      <h3>기본은 Mac 안에서</h3>
+      <p>녹음, 텍스트 변환, 요약, 질문하기 모두 이 Mac에서 처리합니다. 처음 받은 AI 모델로 인터넷 없이도 정리할 수 있습니다.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <h3>외부 AI는 직접 고를 때만</h3>
+      <p>Claude, ChatGPT, Cursor를 연결해 요약할 때만 그 회차의 대화 텍스트를 보냅니다. 녹음 파일과 목소리 정보는 보내지 않습니다.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <h3>30일 뒤 자동 삭제</h3>
+      <p>녹음과 텍스트, 요약은 녹음 종료 30일 뒤 지워집니다. 필요한 기록은 그 전에 PDF나 텍스트로 내보내세요.</p>
+    </article>
+  </div>
+  <p class="center more"><a href="./privacy/">개인정보 처리방침 자세히 보기</a></p>
+</section>
+
+<section class="plan" aria-labelledby="plan-title">
+  <div class="plan-card">
+    <div>
+      <p class="kicker">이용 방법</p>
+      <h2 id="plan-title">3시간 무료, 그다음은 한 번 구입</h2>
+      <p>모든 기능을 무료로 써 보세요. 텍스트로 변환한 녹음이 모두 3시간이 되면 새 변환에 앱 내 구입이 필요합니다. 구독이 아니며, 구입하지 않아도 이미 만든 기록은 계속 보고 내보낼 수 있습니다.</p>
+    </div>
+    <dl class="specs">
+      <div><dt>Mac</dt><dd>Apple Silicon (M1 이상)</dd></div>
+      <div><dt>운영체제</dt><dd>macOS 14 이상</dd></div>
+      <div><dt>메모리</dt><dd>8GB 이상, 16GB 권장</dd></div>
+      <div><dt>첫 실행</dt><dd>AI 모델 약 3.75GB 받기</dd></div>
+    </dl>
+  </div>
+  <p class="center more">궁금한 점은 <a href="./support/">지원 페이지</a>에서 확인하세요.</p>
+</section>
 </main>
+<footer><span>Penby · 녹음을 텍스트와 요약 초안으로 정리하는 Mac 앱</span><nav><a href="./support/">지원</a><a href="./privacy/">개인정보 처리방침</a></nav></footer>
 </body>
 </html>
